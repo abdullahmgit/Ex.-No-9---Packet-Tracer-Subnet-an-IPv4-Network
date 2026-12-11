@@ -1,5 +1,5 @@
 # Ex. No: 9 - Packet Tracer: Subnet an IPv4 Network
-# Date: ___________
+# Date: 3.12.26
 ________________________________________ <br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -19,8 +19,8 @@ ________________________________________
 •	Copper straight-through cables for LAN links<br>
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________<br>
-# Network Topology Diagram
-(Insert your Packet Tracer screenshot showing CustomerRouter → LAN-A Switch → PC-A, CustomerRouter → LAN-B Switch → PC-B, and ISP side with Router, Switch, Workstation, Server, and Serial link.)<br>
+# Network Topology Diagram<br>
+<img width="940" height="367" alt="image" src="https://github.com/user-attachments/assets/f63c2254-5b31-4545-b90f-07256f22860d" />
 ________________________________________<br>
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -94,8 +94,12 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
+<img width="896" height="281" alt="image" src="https://github.com/user-attachments/assets/ecd8cf18-bed6-45e6-bb6b-b0b5b12b04ab" />
 •	show ip route<br>
+<img width="892" height="463" alt="image" src="https://github.com/user-attachments/assets/bccccf40-ebb2-4afe-b2a3-8f160b00c577" />
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
+<img width="695" height="312" alt="image" src="https://github.com/user-attachments/assets/a65ab456-8185-4dc5-ab00-fbf191b8c3ee" />
+<img width="792" height="310" alt="image" src="https://github.com/user-attachments/assets/d5a1f66e-8e92-4e65-85fd-fd53c10003dd" />
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
